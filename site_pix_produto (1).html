@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Compra do Produto</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background: url('https://cdn.discordapp.com/attachments/1411094620045049966/1446246572726947954/Captura_de_tela_2025-12-04_174948.png?ex=69334994&is=6931f814&hm=8619f02a06909ad52bedab07964ab1801b05c67710e26d96f79da7a2e1279505') no-repeat center center fixed;
+      background-size: cover;
+      color: #fff;
+    }
+    .container {
+      backdrop-filter: blur(6px);
+      background: rgba(0,0,0,0.5);
+      padding: 20px;
+      max-width: 420px;
+      margin: 80px auto;
+      border-radius: 16px;
+    }
+    h1 {
+      text-align: center;
+    }
+    button {
+      width: 100%;
+      padding: 12px;
+      font-size: 16px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+    .pix-btn {
+      background: yellow;
+      color: #000;
+    }
+    .whatsapp-btn {
+      background: #ffffff;
+      color: #000;
+      text-decoration: none;
+      display: inline-block;
+      text-align: center;
+      line-height: 40px;
+      border-radius: 8px;
+      width: 100%;
+      height: 40px;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    
+    <h1>Darkzera Shadow Pack</h1>
+    <p style="text-align:center; font-size:18px; margin-top:-10px;">Pagamento do Pack</p>
+    <p>Envie o pagamento via PIX e após confirmação você receberá o produto diretamente no WhatsApp.</p>
+
+    <h3>Chave PIX:</h3>
+    <p><strong>85985038987</strong><br><span style="font-size:14px; opacity:0.9;">Infinite Pay (Banco)</span></p>
+
+    <p><strong>Suporte:</strong> Samuel</p>
+
+    <button class="pix-btn" onclick="copyPix()">Copiar chave PIX</button>
+
+    <a class="whatsapp-btn" href="https://wa.me/5585985038987" target="_blank">Enviar Comprovante</a>
+  </div>
+
+  <script>
+    function copyPix() {
+      navigator.clipboard.writeText('85985038987');
+      alert('Chave PIX copiada!');
+    }
+  </script>
+</body>
+</html>
